@@ -1,0 +1,310 @@
+.head1 {
+    display: flex;
+    justify-content: space-evenly;
+    width: auto;background-color: #FFFFFF;margin: 0px;
+
+}
+
+
+.text {
+    width: 60%;
+    height: 50px;
+    font-size: 19px;
+}
+
+.tex1 {
+    width: 6%;
+    height: 40px;
+    background-color: #EB4E62;
+    color: #ffffff;
+    border-radius: 5PX;
+    font-size: 15px;
+    font-family: sans-serif;position: relative;top: 5px;
+    
+}
+
+
+
+.nav{
+    font: 14px   system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #333333;
+    padding: 0px 10px 0px 0px ;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    width: 80%;
+    background-color: #F5F5F5;
+    text-transform: capitalize;
+    font-weight: 500;
+    word-spacing: 15px;
+    text-indent: 40px;
+
+}
+.card {
+    width: 50%;
+    height: 100%;
+
+}
+
+.grid {
+    height: 100px;
+    width: 40%;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    display: grid;
+    align-items: center;
+    justify-content: flex-start;
+   
+
+}
+
+
+.gift {
+    border-radius: 8px;
+}
+
+.para {
+    color: #666666;
+    text-align: center;
+}
+
+.head {
+    color: #222222;text-align: center;
+}
+
+
+
+.bg {
+    background-color: rgb(51, 51, 51);
+    color: rgb(128, 128, 128);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 16PX;
+
+}
+
+.list {
+    font-weight: 300;
+    color: #ffffff;
+    font-size: 20px;
+    font-family: Roboto, sans-serif;
+}
+
+.got {
+    font-size: 16px;
+    font-family: Roboto, sans-serif;
+    color: rgb(153, 153, 153);
+}
+
+.but {
+    background: rgb(220, 53, 75);
+    color: rgb(255, 255, 255);
+    height: 50px;
+    width: 150px;
+    font-size: 16px;
+    border-radius: 7px;
+}
+
+.div {
+    background-color: rgb(64, 64, 64);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 120px ;
+}
+
+.div1 {
+
+    width: 400PX;
+    color: #CCCCCC;
+    padding: 16PX 0PX;
+    font-size: 11px;
+    color: #CCCCCC;
+    
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.foot {
+  
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    padding: 16px 0px;
+
+}
+
+
+.big {
+    padding: 16px 12px;
+    background-color: rgb(51, 51, 51);
+    font-family: Roboto, sans-serif;
+    text-indent: 8% ;
+    
+}
+
+.sml {
+    padding: 24px 0px 0px;
+    color: #999999;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.mini {
+    font-size: 11px;
+    color: #808080;
+    line-height: 20px;
+    text-transform: capitalize;
+    padding: 24px 0px 0px;
+}
+.line{align-items: center;
+justify-content: center;}
+
+.icon{display: flex;
+justify-content: center;
+align-items: center;}
+
+.oh{
+    color: #666666;
+    font-size: 12px ;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 30px 30px 46px;
+    text-align: center;
+
+}
+
+
+.eve{   
+    text-align: left;
+    font-size: 24px;
+    font-weight: 700;
+     text-transform : capitalize;
+    color: rgb(51, 51, 51);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    }
+
+
+.boe{
+   width: 200px ;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: transparent;
+    color: rgb(220, 53, 88);
+    border: 1px solid rgb(220, 53, 88);
+    height:40px;
+        
+    padding: 0px 2px;
+    border-radius: 4px;
+}
+.li{text-transform : capitalize;display: flex;height: 30px; column-gap: 10px;position: relative;top: 70px;right: 310px;
+}
+.mus{border: 1px solid #a5a5a5;
+    width: 110px;background-color: #FFFFFF;
+    border-radius: 20px ;align-items: center; justify-content: center;display: flex;
+    font: 12px;color: #DC354B;
+}
+.com{border: 1px solid #a5a5a5;
+    width: 120px; background-color: #FFFFFF;
+    border-radius: 20px ;align-items: center; justify-content: center;display: flex;
+    font: 12px;color: #DC354B;}
+
+.kid{border: 1px solid #a5a5a5;
+    width: 60px;background-color: #FFFFFF;
+    border-radius: 20px;align-items: center; justify-content: center;display: flex;
+    font: 12px;color: #DC354B;}
+
+.wrk{border: 1px solid #a5a5a5;
+    width: 100px;background-color: #FFFFFF;
+    border-radius: 20px ;align-items: center; justify-content: center;display: flex;
+    font: 12px;color: #DC354B;}
+
+.exh{border: 1px solid #a5a5a5;
+    width: 100px;background-color: #FFFFFF;
+    border-radius: 20px ;align-items: center; justify-content: center;display: flex;
+    font: 12px;color: #DC354B;}
+
+
+.meet{display: flex;
+margin: 5%;}
+
+.eve1{text-align: left;
+    font-size: 24px;
+    font-weight: 700;
+     text-transform : capitalize;
+    color: rgb(51, 51, 51);position: relative; left :-60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.cls{
+    
+    margin-bottom: 12px;
+    padding: 16px;display: none;
+    border-radius: 4px;
+}
+.da{ border-radius: 4px;
+     text-indent: 20px;
+  background-color: rgb(255, 255, 255);
+  height: 40px;
+  width: 200px;
+  word-spacing: 112px;
+}
+.cls{
+      display: grid;  
+      
+    font-size: 14px;
+    color: rgb(51, 51, 51);
+     text-transform : capitalize;
+     line-height: 40px;
+     position: relative;
+     top: 40px;
+     right:90px ;    
+}
+.la{ border-radius: 4px;
+     text-indent: 20px;
+  background-color: rgb(255, 255, 255);
+  height: 40px;
+  width: 200px;
+ word-spacing: 85px;
+}
+
+.ca{ border-radius: 4px;
+     text-indent: 20px;
+  background-color: rgb(255, 255, 255);
+  height: 40px;
+  width: 200px;
+   word-spacing: 80px;
+}
+
+  .mo{ border-radius: 4px;
+     text-indent: 20px;
+  background-color: rgb(255, 255, 255);
+  height: 40px;
+  width: 200px;
+  word-spacing: 79px; 
+   }
+
+  .pr{ border-radius: 4px;
+     text-indent: 20px;
+  background-color: rgb(255, 255, 255);
+  height: 40px;
+  width: 200px; 
+ word-spacing: 110px;}
+
+
+.grid3{ height: 100px;
+    width: 40%;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    display: grid;
+    align-items: center;
+    justify-content: flex-start;position: relative; top: -370px;right: -300px;}
